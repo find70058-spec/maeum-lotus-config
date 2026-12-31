@@ -1,1 +1,13 @@
-
+{
+  "android": {
+    "latestVersionCode": 6,
+    "latestVersionName": "1.0.5",
+    "minVersionCode": 1,
+    "message": "365일 일일독경과 최신 버전 확인 기능이 추가되었어요.",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.iplusyou.maeumlotus"
+  },
+  "subscription": {
+    "enabled": false,
+    "planNotice": ""
+  }
+}
