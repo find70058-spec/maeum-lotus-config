@@ -1,9 +1,9 @@
 {
   "android": {
-    "latestVersionCode": 6,
-    "latestVersionName": "1.0.5",
+    "latestVersionCode": 7,
+    "latestVersionName": "1.0.6",
     "minVersionCode": 1,
-    "message": "365일 일일독경과 최신 버전 확인 기능이 추가되었어요.",
+    "message": "초기 설치 용량이 26MB로 대폭 가벼워졌어요. 경전 음성은 필요할 때 경전별로 받아 들을 수 있어요.",
     "storeUrl": "https://play.google.com/store/apps/details?id=com.iplusyou.maeumlotus"
   },
   "subscription": {
